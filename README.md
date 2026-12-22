@@ -20,16 +20,17 @@ I choose designs by weighing trade-offs, and back each choice with evidence.
 
 <hr>
 
-<h4> Working with AI </h4>
-<a href="https://idea9940.tistory.com/22"><img src="https://img.shields.io/badge/AI에게_맡긴_작업을_설명할_수_있도록-000000?style=flat-square&logo=Tistory&logoColor=white"></a><br>
-<a href="https://github.com/ghkdtjfxkd/ltm-for-llm"><img src="https://img.shields.io/badge/LTM_for_LLM:_AI용_기록_체계-000000?style=flat-square&logo=GitHub&logoColor=white"></a>
-
-<hr>
-
 <h4> Writings </h4>
+<a href="https://idea9940.tistory.com/23"><img src="https://img.shields.io/badge/나의_결제_연동_복수전-000000?style=flat-square&logo=Tistory&logoColor=white"></a><br>
 <a href="https://idea9940.tistory.com/20"><img src="https://img.shields.io/badge/작은_서버에서_지도를_다룬_방법-000000?style=flat-square&logo=Tistory&logoColor=white"></a><br>
 <a href="https://idea9940.tistory.com/21"><img src="https://img.shields.io/badge/이벤트_드리븐_아키텍처_정리-000000?style=flat-square&logo=Tistory&logoColor=white"></a>
 
+
+<hr>
+
+<h4> Working with AI </h4>
+<a href="https://idea9940.tistory.com/22"><img src="https://img.shields.io/badge/AI에게_맡긴_작업을_설명할_수_있도록-000000?style=flat-square&logo=Tistory&logoColor=white"></a><br>
+<a href="https://github.com/ghkdtjfxkd/ltm-for-llm"><img src="https://img.shields.io/badge/LTM_for_LLM:_AI용_기록_체계-000000?style=flat-square&logo=GitHub&logoColor=white"></a>
 
 <hr>
 
